@@ -1,0 +1,35 @@
+Team number:
+
+Team members:
+
+Grade:   /225
+
+Comments:
+
+Testing:
+	-Submission layout:
+		-The repository only contains required files:
+		-The  repository does not contain unecessary files, 
+		 such as .class files, input and output folders:
+	-Functional Requirements:
+		 -A small data set is used to demonstrate that the queries are working correctly:
+		 	-Describe the data set: (10 points)
+			-Show the results of the queries on the small data set and why they
+			 are correct: (30 points)
+
+		-Quality of six queries: 
+			-Queries preapproved by the instructor before implementation: (10 points)
+			-Quality of the queries being asked: (20 points)
+		-Six queries are implemented on the full data set. The results of the queries
+		 are provided in the README.md file: (90 points)
+
+	-Spark tuning and optimization:
+		-Partitioning and scaling, join optimization, caching, other optiizations. describe the
+		effect of each optimization in the README.md file: (30 points)
+
+Design & documentation (35 points):
+	-README.md file: (20 points)
+
+	-Code organization & style: (15 points)
+		-The code is documented professionally:
+		-The code is readable without unreasonable effort:
