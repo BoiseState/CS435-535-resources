@@ -1,8 +1,9 @@
 """CS435/535 Chapter 9 demo: Delta Lake with PySpark.
 
 Runs every example from the slides on a tiny synthetic loans table.
-    pip install pyspark==4.2.0 delta-spark==4.4.1   (needs Java 17+)
-    python ch9_delta_demo.py
+Make sure to use our custom python install using py-cluster.
+
+    py-cluster ch9_delta_demo.py
 """
 import os
 import shutil
